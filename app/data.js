@@ -1,5 +1,8 @@
 // app/data.js
 
+// ==============================
+// PERSONAL INFO
+// ==============================
 export const personalInfo = {
   name: "Riva Imanudin",
   role: "Fullstack Developer & Hardware Integration Specialist",
@@ -9,10 +12,13 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/rivaimanudin/",
   github: "https://github.com/rivaile96",
   location: "Jakarta Selatan",
-  cvFile: "/cv.pdf", 
+  cvFile: "/cv.pdf",
   htbFile: "/transcript.pdf"
 };
 
+// ==============================
+// EXPERIENCE
+// ==============================
 export const experience = [
   {
     date: "2024 - Sekarang",
@@ -48,7 +54,9 @@ export const experience = [
   }
 ];
 
-// --- UPDATE BAGIAN PROJECT INI ---
+// ==============================
+// PROJECTS
+// ==============================
 export const projects = [
   {
     title: "G-Track (Genesis Eco)",
@@ -65,12 +73,11 @@ export const projects = [
         "Driver Management: CRUD data pengemudi & cetak ID Card."
       ],
       flow: "Device GPS mengirim data -> Server menerima via API -> Broadcast via WebSocket -> Admin Dashboard update posisi di Peta.",
-      // Ganti link gambar ini dengan screenshot dashboard lu nanti
-      images: ["/images/hero-workspace.jpg"] 
+      images: ["/projects/g-track/dashboard.jpg"]
     }
   },
   {
-    title: "G-Service Management",
+    title: "G-Service Management (Genesis Eco)",
     category: "After Sales ERP",
     tech: ["Laravel 12", "Gemini AI", "Laravel Turbo", "MySQL"],
     description: "ERP manajemen servis end-to-end dengan diagnosa AI dan tracking publik.",
@@ -84,11 +91,11 @@ export const projects = [
         "Dashboard Statistik: Grafik performa teknisi dan status garansi."
       ],
       flow: "Unit Masuk -> AI Diagnosa -> Teknisi Kerja -> Approval Customer -> Billing -> Unit Keluar.",
-      images: ["/images/hero-workspace.jpg"]
+      images: ["/projects/g-service/main-dashboard.jpg"]
     }
   },
   {
-    title: "G-Attendance",
+    title: "G-Attendance (Genesis Eco)",
     category: "Workforce Mgmt",
     tech: ["Laravel 11", "Alpine.js", "GSAP", "Geo-Fencing"],
     description: "Sistem absensi modern dengan validasi hybrid (WiFi IP & GPS).",
@@ -102,7 +109,25 @@ export const projects = [
         "Rekap Otomatis: Laporan kehadiran bulanan siap cetak."
       ],
       flow: "User Login -> Cek Radius/WiFi -> Selfie -> Data Tersimpan -> Notifikasi ke Admin.",
-      images: ["/images/hero-workspace.jpg"]
+      images: ["/projects/g-attendance/login-screen.jpg"]
+    }
+  },
+  {
+    title: "G-Activity (Genesis Eco)",
+    category: "Sales Ops & CRM",
+    tech: ["Laravel", "React.js", "MySQL", "WebSockets"], // Tech stack sesuai request
+    description: "Platform kolaborasi Sales & Support untuk manajemen meeting, database customer (CRM), dan reimbursement.",
+    detail: {
+      problem: "Koordinasi jadwal demo/meeting antara Sales dan Technical Support sering bentrok, Manager sulit memantau alokasi tim di lapangan, dan data kontak PIC customer tidak tersentralisasi.",
+      solution: "Digitalisasi alur kolaborasi Sales-Support dengan sistem approval Manager, database CRM terpusat, dan fitur tracking aktivitas harian beserta reimbursement.",
+      features: [
+        "Resource Request Flow: Sales request pendampingan -> Approval & Assignment oleh Manager -> Notifikasi ke Support.",
+        "Customer CRM: Database lengkap PIC perusahaan dan histori progres prospek (Leads).",
+        "Activity Log & Reimbursement: Pencatatan aktivitas harian (kantor/lapangan) dan pengajuan klaim biaya operasional.",
+        "Smart Notification: Sistem notifikasi real-time untuk assignment tugas meeting/demo."
+      ],
+      flow: "Sales Request Support -> Manager Assign Tim -> Notif ke Support -> Support Accept/Decline (with Reason) -> Activity Logged.",
+      images: ["/projects/g-activity/2.png"] // Jangan lupa siapin folder & gambarnya di public
     }
   },
   {
@@ -120,18 +145,62 @@ export const projects = [
         "Pengumuman Realtime: Status kelulusan bisa dicek siswa."
       ],
       flow: "Registrasi -> Bayar (Callback Gateway) -> Isi Form -> Tes Online -> Pengumuman.",
-      images: ["/images/hero-workspace.jpg"]
+      images: ["/projects/ppdb/1.jpg"]
     }
   }
 ];
 
+// ==============================
+// 🔥 SKILLS (UPDATED TOTAL)
+// ==============================
 export const skills = [
-  { category: "Backend & Logic", items: ["Laravel 12", "PHP 8+", "Gemini AI", "Queue Jobs"] },
-  { category: "Frontend", items: ["Next.js", "Alpine.js", "GSAP", "Tailwind CSS"] },
-  { category: "Hardware/IoT", items: ["RFID & BLE", "AutoID (Zebra/Honeywell)", "IoT Integration"] },
-  { category: "Tools & Infra", items: ["Linux (Ubuntu)", "Docker", "Git", "MySQL"] }
+  { 
+    category: "Fullstack Web Dev", 
+    items: [
+      "Laravel 12", 
+      "Next.js & React", 
+      "PHP 8+", 
+      "Alpine.js & GSAP", 
+      "Tailwind CSS",
+      "WebSocket (Reverb)"
+    ] 
+  },
+  { 
+    category: "AutoID & IoT Integration", 
+    items: [
+      "RFID & NFC Implementation", 
+      "Bluetooth Low Energy (BLE)", 
+      "Scanner (Zebra/Honeywell/Etc)", 
+      "Barcode Printers & POS System", 
+      "Serial Communication Integration"
+    ] 
+  },
+  { 
+    category: "Cyber Security", 
+    items: [
+      "Penetration Testing", 
+      "Vulnerability Scanning", 
+      "Information Gathering", 
+      "SQL Injection & XSS Analysis", 
+      "Nmap, Burp Suite & Metasploit"
+    ] 
+  },
+  { 
+    category: "Server & Data Mgmt", 
+    items: [
+      "Linux Server (Ubuntu/Kali)", 
+      "Database Management (MySQL)", 
+      "Data Backup & Recovery", 
+      "Docker Containerization", 
+      "Nginx/Apache Configuration",
+      "Git Version Control"
+    ] 
+  }
 ];
 
+// ==============================
+// CERTIFICATES
+// ==============================
 export const certificates = [
   { title: "Honeywell Technical Accreditation", image: "https://i.imgur.com/OIdmpsL.jpeg" },
   { title: "Fortinet NSE 1 Network Security", image: "https://i.imgur.com/ygRaqwP.jpeg" },
@@ -141,6 +210,9 @@ export const certificates = [
   { title: "Web Design Certificate", image: "https://i.imgur.com/3bfHrk5.jpeg" }
 ];
 
+// ==============================
+// EDUCATION
+// ==============================
 export const education = [
   {
     school: "Universitas Terbuka",
@@ -151,6 +223,9 @@ export const education = [
   }
 ];
 
+// ==============================
+// HACKTHEBOX MODULES
+// ==============================
 export const htbModules = [
   "Operating System Fundamentals",
   "Linux Fundamentals",
