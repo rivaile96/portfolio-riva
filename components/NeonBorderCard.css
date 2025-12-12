@@ -1,0 +1,13 @@
+.neon-border-card {
+  position: relative; padding: 2px; border-radius: 18px; overflow: hidden; z-index: 1;
+}
+.neon-border-card::before {
+  content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 250%; height: 250%;
+  background: conic-gradient(from 0deg, #9333ea, #06b6d4, #9333ea);
+  animation: rotate 4s linear infinite; z-index: -1;
+}
+.neon-border-card-content {
+  background: #0a0a12; border-radius: 16px; height: 100%; width: 100%; overflow: hidden;
+}
+@keyframes rotate { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
